@@ -1,0 +1,15 @@
+test_availability (test_ridelink.TestRideLink.test_availability) ... ok
+test_empty (test_ridelink.TestRideLink.test_empty) ... ok
+test_invalid (test_ridelink.TestRideLink.test_invalid) ... ok
+test_move (test_ridelink.TestRideLink.test_move) ... ok
+test_nearest_and_busy (test_ridelink.TestRideLink.test_nearest_and_busy) ... ok
+test_radius_boundary (test_ridelink.TestRideLink.test_radius_boundary) ... ok
+test_ring_early_stop (test_ridelink.TestRideLink.test_ring_early_stop) ... ok
+test_stats (test_ridelink.TestRideLink.test_stats) ... ok
+test_tie (test_ridelink.TestRideLink.test_tie) ... ok
+test_unknown (test_ridelink.TestRideLink.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
