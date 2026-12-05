@@ -1,0 +1,17 @@
+3.13.5 Linux-6.18.64-x86_64-with-glibc2.41
+
+N=10000; 5000 updates, 500 matches, 50 undo requests; sum(k)=2295
+version       forward ms    undo ms*    full ms     update us/call   retained B   peak B
+phase2            5.913       N/A      5.716           0.764       187888    188216
+rollback          7.671     2.372      9.911           1.082       589824    590080
+optimized         6.402     2.124      8.473           0.858       589712    590040
+* undo separately timed; full includes forward + undo only where supported. Phase2 full is forward-only.
+Memory: net traced allocations and peak during 5000 updates, setup excluded; not RSS.
+
+N=50000; 5000 updates, 500 matches, 50 undo requests; sum(k)=2519
+version       forward ms    undo ms*    full ms     update us/call   retained B   peak B
+phase2           14.677       N/A     15.450           1.217        18128     18456
+rollback         17.504     2.641     19.792           1.646       420064    420320
+optimized        15.099     2.662     19.380           1.351       419952    420280
+* undo separately timed; full includes forward + undo only where supported. Phase2 full is forward-only.
+Memory: net traced allocations and peak during 5000 updates, setup excluded; not RSS.
